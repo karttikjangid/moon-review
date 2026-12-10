@@ -11,7 +11,8 @@ One line, in the Moon's voice, reviewing Earth. The Apollo crews left laser retr
 ## Run it
 
 ```sh
-python3 main.py   # writes the line to /output/entry.txt
+python3 main.py          # writes the line to /output/entry.txt, as make.fun runs it
+python3 main.py ./out    # or to ./out/entry.txt, for a local test
 ```
 
 ---
